@@ -1,0 +1,2 @@
+true;Arrumar a casa
+false;Fazer compras
